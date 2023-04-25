@@ -26,7 +26,7 @@ Identação no python(TAB) significa um bloco de código, em outras linguagens d
 ## 2 - Exercicios de programação 
 
 1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números 
-https://github.com/Nego-05/Caderno-do-Pedro/blob/main/3multiplicador.py
+Resposta: https://github.com/Nego-05/Caderno-do-Pedro/blob/main/3multiplicador.py
 
 2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
-https://github.com/Nego-05/Caderno-do-Pedro/blob/main/4idade.py
+Resposta: https://github.com/Nego-05/Caderno-do-Pedro/blob/main/4idade.py
