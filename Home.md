@@ -40,12 +40,12 @@ R: É um jogo que você pode criar usando sua criatividade usando imagens, falas
 
 3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
 
-R: 
+R: Abra o Ren'Py, clique em "+ Create New Project"; Em seguida, coloque o nome do projeto e aperte Enter; Escolha "English" e clique em Continue; Irá abrir um painel pra você escolher como você deseja a interface da sua VN; Ao se decidir, clique novamente em Continue.
 
 3.3 - Qual o comando para criar um novo personagem?
 
-R: 
+R: define b = Character
 
 3.4 - Como exibir a fala do personagem?
 
-R:
+R: # These display lines of dialogue. b "voce acabou de criar um jogo"
