@@ -30,3 +30,22 @@ Resposta: https://github.com/Nego-05/Caderno-do-Pedro/blob/main/3multiplicador.p
 
 2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade.
 Resposta: https://github.com/Nego-05/Caderno-do-Pedro/blob/main/4idade.py
+
+## 3 - Game RENPY
+Questões:
+
+3.1 - O que é RENPY?
+
+R:
+
+3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
+
+R:
+
+3.3 - Qual o comando para criar um novo personagem?
+
+R:
+
+3.4 - Como exibir a fala do personagem?
+
+R:
