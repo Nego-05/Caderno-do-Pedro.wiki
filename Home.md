@@ -36,15 +36,15 @@ Questões:
 
 3.1 - O que é RENPY?
 
-R:
+R: É um jogo que você pode criar usando sua criatividade usando imagens, falas entre personagens e etc.
 
 3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
 
-R:
+R: 
 
 3.3 - Qual o comando para criar um novo personagem?
 
-R:
+R: 
 
 3.4 - Como exibir a fala do personagem?
 
