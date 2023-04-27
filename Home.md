@@ -36,7 +36,7 @@ Questões:
 
 3.1 - O que é RENPY?
 
-R: É um jogo que você pode criar usando sua criatividade usando imagens, falas entre personagens e etc.
+R: É um aplicativo que você pode criar usando sua criatividade usando imagens, falas entre personagens e etc.
 
 3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
 
