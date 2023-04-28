@@ -53,4 +53,28 @@ R: # These display lines of dialogue. b "voce acabou de criar um jogo"
 ## 4 - Menu interativo RENPY
 4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
 
-R:
+R: 
+ # aqui começa o menu
+menu:
+
+    "Já ouvi sim!":
+        jump sim
+
+    "Não, nunca ouvi.":
+        jump não
+
+label sim:
+
+    m "Vou para sala do hokage agora"
+
+    jump marry
+
+label não:
+
+    m "Vou para a sala dos uchihas "
+
+    jump marry
+
+label marry:
+
+    "And so, we become a visual novel creating duo."
