@@ -49,3 +49,8 @@ R: define b = Character
 3.4 - Como exibir a fala do personagem?
 
 R: # These display lines of dialogue. b "voce acabou de criar um jogo"
+
+## 4 - Menu interativo RENPY
+4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
+
+R:
