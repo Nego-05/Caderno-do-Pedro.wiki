@@ -89,14 +89,12 @@ R: 'nome=input("Qual seu nome?")'
 
 C = 5 * ((F-32) / 9). 
 
-`f=input("Qual a temperatura em graus Fahrenheit? ")`
+'f=input("Qual a temperatura em °F?")'
 
-`x=float(f)`
+'f=float(f)'
 
-`print(x)`
+'c=5*((f-32))/9'
 
-`c = 5 * ((x-32) / 9)`
-
-`print(c)`
+'print(c)'
 
 5.3 - Faça um programa que peça para o usuario digitar uma letra e verifique se a letra é vogal ou consoante
